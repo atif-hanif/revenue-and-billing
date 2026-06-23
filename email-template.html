@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="theme_ocean" />
+    <title>Email Template | EazyFlow Revenue & Billing Suite</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/datatables/dataTables.bs5.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    
+</head>
+
+<body>
+    <nav class="nxl-navigation">
+        <div class="navbar-wrapper">
+            <div class="m-header">
+                <a class="logo logo-lg mb-0">
+                    <img src="assets/images/eazy-flow-logo.png" class="w-75">
+                </a>
+                <a class="logo logo-sm mb-0">
+                    <img src="assets/images/favicon.png" class="img-fluid"> 
+                </a>
+            </div>
+            <div class="navbar-content">
+                <ul class="nxl-navbar">
+                    <li class="nxl-item">
+                        <a href="client-onboarding.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-user"></i></span>
+                            <span class="nxl-mtext">Client Onboarding</span>
+                        </a>
+                    </li>
+                    <li class="nxl-item">
+                        <a href="client-list.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-users"></i></span>
+                            <span class="nxl-mtext">Client List</span>
+                        </a>
+                    </li>
+                    <li class="nxl-item">
+                        <a href="clients.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-users"></i></span>
+                            <span class="nxl-mtext">Client</span>
+                        </a>
+                    </li>
+                    <li class="nxl-item">
+                        <a href="email-template.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-mail"></i></span>
+                            <span class="nxl-mtext">Email Template</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="nxl-header">
+        <div class="header-wrapper">
+            <div class="header-left d-flex align-items-center gap-4">
+                <a href="javascript:void(0);" class="nxl-head-mobile-toggler" id="mobile-collapse">
+                    <div class="hamburger hamburger--arrowturn">
+                        <div class="hamburger-box">
+                            <div class="hamburger-inner"></div>
+                        </div>
+                    </div>
+                </a>
+                <div class="nxl-navigation-toggle">
+                    <a href="javascript:void(0);" id="menu-mini-button">
+                        <i class="feather-align-left"></i>
+                    </a>
+                    <a href="javascript:void(0);" id="menu-expend-button" style="display: none">
+                        <i class="feather-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header-right ms-auto">
+                <div class="d-flex align-items-center">
+                    <div class="dropdown nxl-h-item">
+                        <a class="nxl-head-link me-3" data-bs-toggle="dropdown" href="#" role="button" data-bs-auto-close="outside">
+                            <i class="feather-bell"></i>
+                            <span class="badge bg-danger nxl-h-badge">3</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end nxl-h-dropdown nxl-notifications-menu">
+                            <div class="d-flex justify-content-between align-items-center notifications-head">
+                                <h6 class="fw-bold text-dark mb-0">Notifications</h6>
+                                <a href="javascript:void(0);" class="fs-11 text-success text-end ms-auto" data-bs-toggle="tooltip" title="Make as Read">
+                                    <i class="feather-check"></i>
+                                    <span>Make as Read</span>
+                                </a>
+                            </div>
+                            <div class="notifications-item">
+                                <img src="assets/images/avatar/2.png" alt="" class="rounded me-3 border" />
+                                <div class="notifications-desc">
+                                    <a href="javascript:void(0);" class="font-body text-truncate-2-line"> <span class="fw-semibold text-dark">Malanie Hanvey</span> We should talk about that at lunch!</a>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="notifications-date text-muted border-bottom border-bottom-dashed">2 minutes ago</div>
+                                        <div class="d-flex align-items-center float-end gap-2">
+                                            <a href="javascript:void(0);" class="d-block wd-8 ht-8 rounded-circle bg-gray-300" data-bs-toggle="tooltip" title="Make as Read"></a>
+                                            <a href="javascript:void(0);" class="text-danger" data-bs-toggle="tooltip" title="Remove">
+                                                <i class="feather-x fs-12"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notifications-item">
+                                <img src="assets/images/avatar/3.png" alt="" class="rounded me-3 border" />
+                                <div class="notifications-desc">
+                                    <a href="javascript:void(0);" class="font-body text-truncate-2-line"> <span class="fw-semibold text-dark">Valentine Maton</span> You can download the latest invoices now.</a>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="notifications-date text-muted border-bottom border-bottom-dashed">36 minutes ago</div>
+                                        <div class="d-flex align-items-center float-end gap-2">
+                                            <a href="javascript:void(0);" class="d-block wd-8 ht-8 rounded-circle bg-gray-300" data-bs-toggle="tooltip" title="Make as Read"></a>
+                                            <a href="javascript:void(0);" class="text-danger" data-bs-toggle="tooltip" title="Remove">
+                                                <i class="feather-x fs-12"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notifications-item">
+                                <img src="assets/images/avatar/4.png" alt="" class="rounded me-3 border" />
+                                <div class="notifications-desc">
+                                    <a href="javascript:void(0);" class="font-body text-truncate-2-line"> <span class="fw-semibold text-dark">Archie Cantones</span> Don't forget to pickup Jeremy after school!</a>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="notifications-date text-muted border-bottom border-bottom-dashed">53 minutes ago</div>
+                                        <div class="d-flex align-items-center float-end gap-2">
+                                            <a href="javascript:void(0);" class="d-block wd-8 ht-8 rounded-circle bg-gray-300" data-bs-toggle="tooltip" title="Make as Read"></a>
+                                            <a href="javascript:void(0);" class="text-danger" data-bs-toggle="tooltip" title="Remove">
+                                                <i class="feather-x fs-12"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center notifications-footer">
+                                <a href="javascript:void(0);" class="fs-13 fw-semibold text-dark">Alls Notifications</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown nxl-h-item">
+                        <a href="javascript:void(0);" data-bs-toggle="dropdown" role="button" data-bs-auto-close="outside">
+                            <img src="assets/images/avatar/user-profile.jpg" alt="user-image" class="img-fluid user-avtar me-0" />
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end nxl-h-dropdown nxl-user-dropdown">
+                            <div class="dropdown-header">
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/images/avatar/user-profile.jpg" alt="user-image" class="img-fluid user-avtar" />
+                                    <div>
+                                        <h6 class="text-dark mb-0">Alexandra Della <span class="badge bg-soft-success text-success ms-1">PRO</span></h6>
+                                        <span class="fs-12 fw-medium text-muted">alex.della@outlook.com</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="javascript:void(0);" class="dropdown-item">
+                                <i class="feather-user"></i>
+                                <span>My Profile</span>
+                            </a>
+                            <a href="./auth-login-minimal.html" class="dropdown-item">
+                                <i class="feather-log-out"></i>
+                                <span>Logout</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="nxl-container">
+        <div class="nxl-content">
+            <div class="main-content">
+                <div class="page-header">
+                    <div class="page-header-left">
+                        <div class="page-header-title">
+                            <h4 class="m-b-10">Email Template Registry</h4>
+                        </div>
+                        <p class="mb-0">Design communication models and map dynamic placeholders to automate client SLA notifications</p>
+                    </div>
+                    <div class="page-header-right ms-auto">
+                        <div class="page-header-right-items">
+                            <div class="d-flex align-items-center gap-2 page-header-right-items-wrapper">
+                                <button type="button" class="btn btn-primary" id="addTemplateBtn">
+                                    <i class="feather-plus me-2"></i>
+                                    <span>Create Custom Template</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <div class="col-lg-3">
+                        <div class="card">
+                            <div class="card-body">
+                                <ul class="nav nav-pills flex-column" id="pills-tab" role="tablist">
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link active w-100 text-start" id="pills-all-tab" data-bs-toggle="pill" data-bs-target="#pills-all" type="button">
+                                            <p class="mb-0 fw-bold">30-Day Renewal Reminder</p>
+                                            <span class="fs-11">Code: RENEWAL_30_DAY_NOTICE</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link w-100 text-start" id="pills-new-tab" data-bs-toggle="pill" data-bs-target="#pills-new" type="button">
+                                            <p class="mb-0 fw-bold">15-Day Critical Renewal Warning</p>
+                                            <span class="fs-11">Code: RENEWAL_15_DAY_NOTICE</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link w-100 text-start" id="pills-active-tab" data-bs-toggle="pill" data-bs-target="#pills-active" type="button">
+                                            <p class="mb-0 fw-bold">Expiry Day Final Alert</p>
+                                            <span class="fs-11">Code: EXPIRY_DAY_NOTICE</span>
+                                        </a>
+                                    </li>
+                                    <!-- <li class="nav-item" role="presentation">
+                                        <a class="nav-link w-100 text-start" id="pills-expiry-tab" data-bs-toggle="pill" data-bs-target="#pills-expiry" type="button">
+                                            <p class="mb-0 fw-bold">Post-Expiry Escalation Action</p>
+                                            <span class="fs-11">Code: POST_EXPIRY_ESCALATION</span>
+                                        </a>
+                                    </li>
+                                    <li class="nav-item" role="presentation">
+                                        <a class="nav-link w-100 text-start" id="pills-expired-tab" data-bs-toggle="pill" data-bs-target="#pills-expired" type="button">
+                                            <p class="mb-0 fw-bold">Welcome & SLA Acceptance</p>
+                                            <span class="fs-11">Code: WELCOME_ONBOARDING</span>
+                                        </a>
+                                    </li> -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="tab-content" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-all" role="tabpanel" aria-labelledby="pills-all-tab" tabindex="0">
+                                <div class="template-wrapper">
+                                    <div class="card view-card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <h6 class="mb-0">30-Day Renewal Reminder</h6>
+                                                    <span class="muted">Placeholder mapping validation code: RENEWAL_30_DAY_NOTICE</span>
+                                                </div>
+                                                <div class="gap-2 d-flex">
+                                                    <button type="button" class="btn btn-primary btn-sm edit-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                                                    <button type="button" class="btn btn-danger btn-sm"><i class="fa-solid fa-trash"></i></button>
+                                                </div>
+                                            </div>
+                                            <hr>
+                                            <span class="fs-11 text-muted">Dispatched Mail Subject Line</span>
+                                            <p class="mb-3 mt-2 py-2 px-3 bg-light rounded">Action Required: Contract Renewal Reminder for {{client_name}}</p>
+                                            <span class="fs-11 text-muted">Default Communication Body Text</span>
+                                            <p class="mb-0 mt-2 p-3 bg-light rounded">
+                                                Dear Partner,
+                                                <br><br>
+                                                We would like to remind you that your service subscription for {{client_name}} is nearing completion. Your current contract is scheduled to conclude on {{contract_end_date}}.
+                                                <br><br>
+                                                Summary:<br>
+                                                - Current Pricing: ${{price}}<br>
+                                                - Next Term Proposed Pricing: ${{next_price}}<br>
+                                                - Renewal Status: {{renewal_type}} Renewal<br>
+                                                <br><br>
+                                                Please let us know if any adjustments are required or if you need help processing your renewal paperwork to prevent service disruption.
+                                                <br><br>
+                                                Best regards,<br>
+                                                {{sender_name}}
+                                                {{sender_title}}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="card d-none edit-card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between">
+                                                <h6 class="mb-0">Edit Template text</h6>
+                                                <button type="button" class="btn btn-danger btn-sm close-edit"><i class="fa-solid fa-xmark"></i></button>
+                                            </div>
+                                            <hr>
+                                            <form>
+                                                <div class="row">
+                                                    <div class="col-md-6 mb-3">
+                                                        <label>Template UI Name</label>
+                                                        <input class="form-control" type="text" value="30-Day Renewal Reminder">
+                                                    </div>
+                                                    <div class="col-md-6 mb-3">
+                                                        <label>Kernel Reference Code</label>
+                                                        <input class="form-control" type="text" value="RENEWAL_30_DAY_NOTICE" disabled>
+                                                    </div>
+                                                    <div class="col-12 mb-3">
+                                                        <label>Default Subject Header Line</label>
+                                                        <input class="form-control" type="text" value="Action Required: Contract Renewal Reminder for {{client_name}}">
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <label>Dynamic Communication Content Body</label>
+                                                        <textarea class="form-control" rows="4"> Dear Partner, We would like to remind you that your service subscription for {{client_name}} is nearing completion. Your current contract is scheduled to conclude on {{contract_end_date}}. Summary: Current Pricing: ${{price}}, Next Term Proposed Pricing: ${{next_price}}, Renewal Status: {{renewal_type}} Renewal<br> Please let us know if any adjustments are required or if you need help processing your renewal paperwork to prevent service disruption. Best regards, {{sender_name}}, {{sender_title}}
+                                                        </textarea>
+                                                    </div>
+                                                    <div class="col-12 mt-3">
+                                                        <div class="gap-2 d-flex justify-content-end">
+                                                            <button type="button" class="btn btn-danger btn-sm close-edit">Discard</button>
+                                                            <button type="button" class="btn btn-primary btn-sm close-edit">Save Template</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-new" role="tabpanel" aria-labelledby="pills-new-tab" tabindex="0">
+                                <div class="template-wrapper">
+                                    <div class="card view-card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <h6 class="mb-0">15-Day Critical Renewal Warning</h6>
+                                                    <span class="muted">Placeholder mapping validation code: RENEWAL_15_DAY_NOTICE</span>
+                                                </div>
+                                                <div class="gap-2 d-flex">
+                                                    <button type="button" class="btn btn-primary btn-sm edit-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                                                    <button type="button" class="btn btn-danger btn-sm"><i class="fa-solid fa-trash"></i></button>
+                                                </div>
+                                            </div>
+                                            <hr>
+                                            <span class="fs-11 text-muted">Dispatched Mail Subject Line</span>
+                                            <p class="mb-3 mt-2 py-2 px-3 bg-light rounded">URGENT: 15 Days Until Service Expiry - {{client_name}}</p>
+                                            <span class="fs-11 text-muted">Default Communication Body Text</span>
+                                            <p class="mb-0 mt-2 p-3 bg-light rounded">
+                                                Dear Management Team,
+                                                <br><br>
+                                                This is a critical reminder that your platform access for {{client_name}} will reach its renewal deadline in exactly 15 days on {{contract_end_date}}.
+                                                <br><br>
+                                                If you have auto-renewal, the price structure of ${{next_price}} will be active automatically. If your renewal mechanism is MANUAL, we must receive your signed addendum by {{contract_end_date}} to maintain continuous database uptime.
+                                                <br><br>
+                                                For questions, please reach out to customer billing directly.
+                                                <br><br>
+                                                In partnership,<br>
+                                                {{sender_name}}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="card d-none edit-card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between">
+                                                <h6 class="mb-0">Edit Template text</h6>
+                                                <button type="button" class="btn btn-danger btn-sm close-edit"><i class="fa-solid fa-xmark"></i></button>
+                                            </div>
+                                            <hr>
+                                            <form>
+                                                <div class="row">
+                                                    <div class="col-md-6 mb-3">
+                                                        <label>Template UI Name</label>
+                                                        <input class="form-control" type="text" value="15-Day Critical Renewal Warning">
+                                                    </div>
+                                                    <div class="col-md-6 mb-3">
+                                                        <label>Kernel Reference Code</label>
+                                                        <input class="form-control" type="text" value="RENEWAL_15_DAY_NOTICE" disabled>
+                                                    </div>
+                                                    <div class="col-12 mb-3">
+                                                        <label>Default Subject Header Line</label>
+                                                        <input class="form-control" type="text" value="URGENT: 15 Days Until Service Expiry - {{client_name}}">
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <label>Dynamic Communication Content Body</label>
+                                                        <textarea class="form-control" rows="4"> Dear Management Team, This is a critical reminder that your platform access for {{client_name}} will reach its renewal deadline in exactly 15 days on {{contract_end_date}}. If you have auto-renewal, the price structure of ${{next_price}} will be active automatically. If your renewal mechanism is MANUAL, we must receive your signed addendum by {{contract_end_date}} to maintain continuous database uptime. For questions, please reach out to customer billing directly. In partnership, {{sender_name}}
+                                                        </textarea>
+                                                    </div>
+                                                    <div class="col-12 mt-3">
+                                                        <div class="gap-2 d-flex justify-content-end">
+                                                            <button type="button" class="btn btn-danger btn-sm close-edit">Discard</button>
+                                                            <button type="button" class="btn btn-primary btn-sm close-edit">Save Template</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-active" role="tabpanel" aria-labelledby="pills-active-tab" tabindex="0">
+                                <div class="template-wrapper">
+                                    <div class="card view-card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between">
+                                                <div>
+                                                    <h6 class="mb-0">Expiry Day Final Alert</h6>
+                                                    <span class="muted">Placeholder mapping validation code: EXPIRY_DAY_NOTICE</span>
+                                                </div>
+                                                <div class="gap-2 d-flex">
+                                                    <button type="button" class="btn btn-primary btn-sm edit-btn"><i class="fa-regular fa-pen-to-square"></i></button>
+                                                    <button type="button" class="btn btn-danger btn-sm"><i class="fa-solid fa-trash"></i></button>
+                                                </div>
+                                            </div>
+                                            <hr>
+                                            <span class="fs-11 text-muted">Dispatched Mail Subject Line</span>
+                                            <p class="mb-3 mt-2 py-2 px-3 bg-light rounded">CONTRACT EXPIRED: Service Deactivation Warning for {{client_name}}</p>
+                                            <span class="fs-11 text-muted">Default Communication body text</span>
+                                            <p class="mb-0 mt-2 p-3 bg-light rounded">
+                                                WARNING:
+                                                <br><br>
+                                                Your contract for {{client_name}} has reached its conclusion date ({{contract_end_date}}).
+                                                <br><br>
+                                                Your service is now operating under the standard grace period of 15 days. Post-expiry escalation structures are active: please finalize your subscription renewal (Current Pricing: ${{price}}) immediately to avoid automatic API lockouts.
+                                                <br><br>
+                                                Final Notice Generated By:<br>
+                                                {{sender_name}}
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="card d-none edit-card">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between">
+                                                <h6 class="mb-0">Edit Template text</h6>
+                                                <button type="button" class="btn btn-danger btn-sm close-edit"><i class="fa-solid fa-xmark"></i></button>
+                                            </div>
+                                            <hr>
+                                            <form>
+                                                <div class="row">
+                                                    <div class="col-md-6 mb-3">
+                                                        <label>Template UI Name</label>
+                                                        <input class="form-control" type="text" value="Expiry Day Final Alert">
+                                                    </div>
+                                                    <div class="col-md-6 mb-3">
+                                                        <label>Kernel Reference Code</label>
+                                                        <input class="form-control" type="text" value="EXPIRY_DAY_NOTICE" disabled>
+                                                    </div>
+                                                    <div class="col-12 mb-3">
+                                                        <label>Default Subject Header Line</label>
+                                                        <input class="form-control" type="text" value="CONTRACT EXPIRED: Service Deactivation Warning for {{client_name}}">
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <label>Dynamic Communication Content Body</label>
+                                                        <textarea class="form-control" rows="4"> WARNING: Your contract for {{client_name}} has reached its conclusion date ({{contract_end_date}}). Your service is now operating under the standard grace period of 15 days. Post-expiry escalation structures are active: please finalize your subscription renewal (Current Pricing: ${{price}}) immediately to avoid automatic API lockouts. Final Notice Generated By: {{sender_name}}
+                                                        </textarea>
+                                                    </div>
+                                                    <div class="col-12 mt-3">
+                                                        <div class="gap-2 d-flex justify-content-end">
+                                                            <button type="button" class="btn btn-danger btn-sm close-edit">Discard</button>
+                                                            <button type="button" class="btn btn-primary btn-sm close-edit">Save Template</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- <div class="tab-pane fade" id="pills-expiry" role="tabpanel" aria-labelledby="pills-expiry-tab" tabindex="0"></div>
+                            <div class="tab-pane fade" id="pills-expired" role="tabpanel" aria-labelledby="pills-expired-tab" tabindex="0"></div> -->
+                        </div>
+                        <div class="card d-none" id="createTemplateCard">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <h6 class="mb-0">Design Template Schema</h6>
+                                    <button type="button" class="btn btn-danger btn-sm close-edit"><i class="fa-solid fa-xmark"></i></button>
+                                </div>
+                                <hr>
+                                <form>
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label>Template UI Name</label>
+                                            <input class="form-control" type="text">
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label>Kernel Reference Code</label>
+                                            <input class="form-control" type="text">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <label>Default Subject Header Line</label>
+                                            <input class="form-control" type="text">
+                                        </div>
+                                        <div class="col-12">
+                                            <label>Dynamic Communication Content Body</label>
+                                            <textarea class="form-control" rows="4"></textarea>
+                                        </div>
+                                        <div class="col-12 mt-3">
+                                            <div class="gap-2 d-flex justify-content-end">
+                                                <button type="button" class="btn btn-danger btn-sm close-edit">Discard</button>
+                                                <button type="button" class="btn btn-primary btn-sm close-edit">Save Template</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <p class="fs-11 text-muted fw-medium text-uppercase mb-0 copyright">
+                <span>Copyright ©</span>
+                <script>
+                    document.write(new Date().getFullYear());
+                </script>
+            </p>
+            <div class="d-flex align-items-center gap-4">
+                <a href="javascript:void(0);" class="fs-11 fw-semibold text-uppercase">Help</a>
+                <a href="javascript:void(0);" class="fs-11 fw-semibold text-uppercase">Terms</a>
+                <a href="javascript:void(0);" class="fs-11 fw-semibold text-uppercase">Privacy</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="assets/js/vendors.min.js"></script>
+    <script src="assets/vendors/datatables/dataTables.min.js"></script>
+    <script src="assets/vendors/datatables/dataTables.bs5.min.js"></script>
+    <script src="assets/js/common-init.min.js"></script>
+    <script src="assets/js/customers-init.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.edit-btn').forEach(button => {
+                button.addEventListener('click', function () {
+                    const wrapper = this.closest('.template-wrapper');
+                    wrapper.querySelector('.view-card').classList.add('d-none');
+                    wrapper.querySelector('.edit-card').classList.remove('d-none');
+                });
+            });
+
+            document.querySelectorAll('.close-edit').forEach(button => {
+                button.addEventListener('click', function () {
+                    const wrapper = this.closest('.template-wrapper');
+                    if (wrapper) {
+                        wrapper.querySelector('.edit-card').classList.add('d-none');
+                        wrapper.querySelector('.view-card').classList.remove('d-none');
+                    }
+                    document.getElementById('createTemplateCard').classList.add('d-none');
+                    document.getElementById('pills-tabContent').classList.remove('d-none');
+                });
+            });
+
+            document.getElementById('addTemplateBtn').addEventListener('click', function () {
+                document.getElementById('pills-tabContent').classList.add('d-none');
+                document.getElementById('createTemplateCard').classList.remove('d-none');
+            });
+        });
+        </script>
+</body>
+
+</html>

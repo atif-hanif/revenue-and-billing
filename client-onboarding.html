@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="" />
+    <meta name="keyword" content="" />
+    <meta name="author" content="theme_ocean" />
+    <title>Client Onboard | EazyFlow Revenue & Billing Suite</title>
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/vendors.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/vendors/jquery-steps/jquery.steps.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.min.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+    
+</head>
+
+<body>
+    <nav class="nxl-navigation">
+        <div class="navbar-wrapper">
+            <div class="m-header">
+                <a class="logo logo-lg mb-0">
+                    <img src="assets/images/eazy-flow-logo.png" class="w-75">
+                </a>
+                <a class="logo logo-sm mb-0">
+                    <img src="assets/images/favicon.png" class="img-fluid"> 
+                </a>
+            </div>
+            <div class="navbar-content">
+                <ul class="nxl-navbar">
+                    <li class="nxl-item">
+                        <a href="client-onboarding.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-user"></i></span>
+                            <span class="nxl-mtext">Client Onboarding</span>
+                        </a>
+                    </li>
+                    <li class="nxl-item">
+                        <a href="client-list.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-users"></i></span>
+                            <span class="nxl-mtext">Client List</span>
+                        </a>
+                    </li>
+                    <li class="nxl-item">
+                        <a href="clients.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-users"></i></span>
+                            <span class="nxl-mtext">Client</span>
+                        </a>
+                    </li>
+                    <li class="nxl-item">
+                        <a href="email-template.html" class="nxl-link">
+                            <span class="nxl-micon"><i class="feather-mail"></i></span>
+                            <span class="nxl-mtext">Email Template</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="nxl-header">
+        <div class="header-wrapper">
+            <div class="header-left d-flex align-items-center gap-4">
+                <a href="javascript:void(0);" class="nxl-head-mobile-toggler" id="mobile-collapse">
+                    <div class="hamburger hamburger--arrowturn">
+                        <div class="hamburger-box">
+                            <div class="hamburger-inner"></div>
+                        </div>
+                    </div>
+                </a>
+                <div class="nxl-navigation-toggle">
+                    <a href="javascript:void(0);" id="menu-mini-button">
+                        <i class="feather-align-left"></i>
+                    </a>
+                    <a href="javascript:void(0);" id="menu-expend-button" style="display: none">
+                        <i class="feather-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="header-right ms-auto">
+                <div class="d-flex align-items-center">
+                    <div class="dropdown nxl-h-item">
+                        <a class="nxl-head-link me-3" data-bs-toggle="dropdown" href="#" role="button" data-bs-auto-close="outside">
+                            <i class="feather-bell"></i>
+                            <span class="badge bg-danger nxl-h-badge">3</span>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end nxl-h-dropdown nxl-notifications-menu">
+                            <div class="d-flex justify-content-between align-items-center notifications-head">
+                                <h6 class="fw-bold text-dark mb-0">Notifications</h6>
+                                <a href="javascript:void(0);" class="fs-11 text-success text-end ms-auto" data-bs-toggle="tooltip" title="Make as Read">
+                                    <i class="feather-check"></i>
+                                    <span>Make as Read</span>
+                                </a>
+                            </div>
+                            <div class="notifications-item">
+                                <img src="assets/images/avatar/2.png" alt="" class="rounded me-3 border" />
+                                <div class="notifications-desc">
+                                    <a href="javascript:void(0);" class="font-body text-truncate-2-line"> <span class="fw-semibold text-dark">Malanie Hanvey</span> We should talk about that at lunch!</a>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="notifications-date text-muted border-bottom border-bottom-dashed">2 minutes ago</div>
+                                        <div class="d-flex align-items-center float-end gap-2">
+                                            <a href="javascript:void(0);" class="d-block wd-8 ht-8 rounded-circle bg-gray-300" data-bs-toggle="tooltip" title="Make as Read"></a>
+                                            <a href="javascript:void(0);" class="text-danger" data-bs-toggle="tooltip" title="Remove">
+                                                <i class="feather-x fs-12"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notifications-item">
+                                <img src="assets/images/avatar/3.png" alt="" class="rounded me-3 border" />
+                                <div class="notifications-desc">
+                                    <a href="javascript:void(0);" class="font-body text-truncate-2-line"> <span class="fw-semibold text-dark">Valentine Maton</span> You can download the latest invoices now.</a>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="notifications-date text-muted border-bottom border-bottom-dashed">36 minutes ago</div>
+                                        <div class="d-flex align-items-center float-end gap-2">
+                                            <a href="javascript:void(0);" class="d-block wd-8 ht-8 rounded-circle bg-gray-300" data-bs-toggle="tooltip" title="Make as Read"></a>
+                                            <a href="javascript:void(0);" class="text-danger" data-bs-toggle="tooltip" title="Remove">
+                                                <i class="feather-x fs-12"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notifications-item">
+                                <img src="assets/images/avatar/4.png" alt="" class="rounded me-3 border" />
+                                <div class="notifications-desc">
+                                    <a href="javascript:void(0);" class="font-body text-truncate-2-line"> <span class="fw-semibold text-dark">Archie Cantones</span> Don't forget to pickup Jeremy after school!</a>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div class="notifications-date text-muted border-bottom border-bottom-dashed">53 minutes ago</div>
+                                        <div class="d-flex align-items-center float-end gap-2">
+                                            <a href="javascript:void(0);" class="d-block wd-8 ht-8 rounded-circle bg-gray-300" data-bs-toggle="tooltip" title="Make as Read"></a>
+                                            <a href="javascript:void(0);" class="text-danger" data-bs-toggle="tooltip" title="Remove">
+                                                <i class="feather-x fs-12"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center notifications-footer">
+                                <a href="javascript:void(0);" class="fs-13 fw-semibold text-dark">Alls Notifications</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown nxl-h-item">
+                        <a href="javascript:void(0);" data-bs-toggle="dropdown" role="button" data-bs-auto-close="outside">
+                            <img src="assets/images/avatar/user-profile.jpg" alt="user-image" class="img-fluid user-avtar me-0" />
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-end nxl-h-dropdown nxl-user-dropdown">
+                            <div class="dropdown-header">
+                                <div class="d-flex align-items-center">
+                                    <img src="assets/images/avatar/user-profile.jpg" alt="user-image" class="img-fluid user-avtar" />
+                                    <div>
+                                        <h6 class="text-dark mb-0">Alexandra Della <span class="badge bg-soft-success text-success ms-1">PRO</span></h6>
+                                        <span class="fs-12 fw-medium text-muted">alex.della@outlook.com</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="javascript:void(0);" class="dropdown-item">
+                                <i class="feather-user"></i>
+                                <span>My Profile</span>
+                            </a>
+                            <a href="./auth-login-minimal.html" class="dropdown-item">
+                                <i class="feather-log-out"></i>
+                                <span>Logout</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="nxl-container">
+        <div class="nxl-content">
+            <div class="main-content">
+                <div class="page-header">
+                    <div class="page-header-left">
+                        <div class="page-header-title">
+                            <h4 class="m-b-10">Client Onboarding Overview</h4>
+                        </div>
+                        <p class="mb-0">Create the client record + define contract basics</p>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <div class="col-12">
+                        <div class="card border-top-0">
+                            <div class="card-body p-0" id="client-onboarding">
+                                <div class="step-title border-top">Client Onboarding</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Client Information</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Industry</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Industry</option>
+                                                    <option>Technology</option>
+                                                    <option>Finance</option>
+                                                    <option>Healthcare</option>
+                                                    <option>Manufacturing</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Company Size</label>
+                                                <select class="form-select">
+                                                    <option selected="" value="">Select Employee Count</option>
+                                                    <option>1-10</option>
+                                                    <option>11-50</option>
+                                                    <option>51-200</option>
+                                                    <option>201-500</option>
+                                                    <option>500+</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Website</label>
+                                                <input class="form-control" type="url">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Tax Registration No (NTN/VAT/TRN)</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Country</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Country</option>
+                                                    <option>United States</option>
+                                                    <option>United Kingdom</option>
+                                                    <option>Germany</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12">
+                                                <label class="form-label">Billing Address</label>
+                                                <textarea class="form-control" rows="3"></textarea>
+                                            </div>
+                                        </div>
+                                        
+                                        <hr>
+
+                                        <h5 class="fw-bold mb-3">Primary Contact Details</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Full Name</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Email Address</label>
+                                                <input class="form-control" type="email">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Phone Number</label>
+                                                <input class="form-control" type="tel">
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Commercial Setup</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract Type</label>
+                                                <select class="form-select">
+                                                    <option>Monthly Retainer</option>
+                                                    <option>Fixed Project</option>
+                                                    <option>Time &amp; Materials</option>
+                                                    <option>Annual Subscription</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Account Owner (Internal)</label>
+                                                <select class="form-select">
+                                                    <option>Select Owner</option>
+                                                    <option>John Doe</option>
+                                                    <option>Sarah Wilson</option>
+                                                    <option>Michael Chen</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Support Owner</label>
+                                                <select class="form-select">
+                                                    <option>Select Owner</option>
+                                                    <option>Customer Success Team A</option>
+                                                    <option>Enterprise Support Group</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        
+                                        <hr>
+                                        <h5 class="mb-3 fw-bold">Timeline &amp; Key Dates</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Onboarding Start Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <!-- <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Estimated Completion Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Billing Start Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract Start Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract End/Renewal Date</label>
+                                                <input class="form-control" type="date">
+                                            </div> -->
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Required Documents</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4 uploader">
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Upload Signed Contract</h5>
+                                                    <p class="text-muted mb-0">PDF, DOCX, DOC</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4 uploader">
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Upload NDA</h5>
+                                                    <p class="text-muted mb-0">PDF, DOCX, DOC</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4 uploader">
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Upload Approved Proposal</h5>
+                                                    <p class="text-muted mb-0">PDF, DOCX, DOC</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Internal Administration</h5>
+                                        <!-- <div class="d-flex align-items-center justify-content-between p-3 rounded-3 custom-switch bd-blue-500">
+                                            <div>
+                                                <p class="mb-1 fw-bold">High-Value Client</p>
+                                                <p class="small mb-0">Flag this client for executive reporting and special attention.</p>
+                                            </div>
+                                            <div class="form-check form-switch p-0 m-0 fs-4">
+                                                <input class="form-check-input ms-0" type="checkbox" role="switch">
+                                            </div>
+                                        </div> -->
+                                        <div class="mt-3">
+                                            <label class="form-label">Priority Level</label>
+                                            <div class="row g-2 priority-btn-group" role="group">
+                                                <div class="col">
+                                                    <input type="radio" class="btn-check" name="priority" id="prio-low" value="low">
+                                                    <label class="btn w-100 bg-light d-block text-center rounded-3" for="prio-low">Low</label>
+                                                </div>
+                                                <div class="col">
+                                                    <input type="radio" class="btn-check" name="priority" id="prio-med" value="medium">
+                                                    <label class="btn w-100 bg-light d-block text-center rounded-3" for="prio-med">Medium</label>
+                                                </div>
+                                                <div class="col">
+                                                    <input type="radio" class="btn-check" name="priority" id="prio-high" value="high">
+                                                    <label class="btn w-100 bg-light d-block text-center rounded-3" for="prio-high">High</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Contract</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Contract Basics</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract ID</label>
+                                                <input class="form-control" type="text" placeholder="000001" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract Type</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Contract Type</option>
+                                                    <option>Saas</option>
+                                                    <option>Custom</option>
+                                                    <option>Hybrid</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Contract Amount</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Currency</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Currency</option>
+                                                    <option>PKR</option>
+                                                    <option>USD</option>
+                                                    <option>Euro</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Discount % (if any)</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Tax %</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                        </div>
+                                        
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">SaaS Specific</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-4">
+                                                <label class="form-label">Billing Frequency</label>
+                                                <select class="form-select">
+                                                    <option disabled="" selected="" value="">Select Billing Frequency</option>
+                                                    <option>Monthly</option>
+                                                    <option>Quarterly</option>
+                                                    <option>Semi-Annual</option>
+                                                    <option>Annual</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-4">
+                                                <label class="form-label">Billing Start Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-4">
+                                                <label class="form-label">Billing End Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Billing Cycle Day</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Billing Cycle Day</option>
+                                                    <option>1</option>
+                                                    <option>2</option>
+                                                    <option>3</option>
+                                                    <option>4</option>
+                                                    <option>5</option>
+                                                    <option>6</option>
+                                                    <option>7</option>
+                                                    <option>8</option>
+                                                    <option>9</option>
+                                                    <option>10</option>
+                                                    <option>11</option>
+                                                    <option>12</option>
+                                                    <option>13</option>
+                                                    <option>14</option>
+                                                    <option>15</option>
+                                                    <option>16</option>
+                                                    <option>17</option>
+                                                    <option>18</option>
+                                                    <option>19</option>
+                                                    <option>20</option>
+                                                    <option>21</option>
+                                                    <option>22</option>
+                                                    <option>23</option>
+                                                    <option>24</option>
+                                                    <option>25</option>
+                                                    <option>26</option>
+                                                    <option>27</option>
+                                                    <option>28</option>
+                                                    <option>29</option>
+                                                    <option>30</option>
+                                                    <option>31</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Renewal Terms (Month)</label>
+                                                <select class="form-select">
+                                                    <option selected="">Select Renewal Terms</option>
+                                                    <option>Monthly</option>
+                                                    <option>Quarterly</option>
+                                                    <option>Yearly</option>
+                                                </select>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Custom Project Specific</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Project Name</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Total Project Value</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Number of Milestones</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Payment Terms </label>
+                                                <select class="form-select">
+                                                    <option selected>Select Payment Terms</option>
+                                                    <option>20</option>
+                                                    <option>40</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 uploader">
+                                                <label class="form-label">Project Scope Document </label>
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Project Scope Document </h5>
+                                                    <p class="text-muted mb-0">PDF, DOCX, DOC</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Compliance</h5>
+                                        <div class="row">
+                                            <div class="col-12 uploader">
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>SLA Document Upload</h5>
+                                                    <p class="text-muted mb-0">PDF, DOCX, DOC</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                            <div class="col-12 col-md-6 mt-3">
+                                                <label class="form-label">Penalty Terms</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 mt-3">
+                                                <label class="form-label">Support Hours</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <div class="row">
+                                            <div class="col-12">
+                                                <div class="d-flex align-items-center justify-content-between p-3 rounded-3 custom-switch bd-blue-500">
+                                                    <div>
+                                                        <p class="mb-1 fw-bold">Auto Renew</p>
+                                                        <p class="small mb-0">Automatically extend contract at term end.</p>
+                                                    </div>
+                                                    <div class="form-check form-switch p-0 m-0 fs-4">
+                                                        <input class="form-check-input ms-0" type="checkbox" role="switch">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 mt-3">
+                                                <div class="d-flex align-items-center gap-3 p-3 rounded-3 bg-secondary text-white">
+                                                    <i class="fa-solid fa-circle-info"></i>
+                                                    <p class="mb-0"><b>Renewal Reminder:</b> Notification will be sent to the contract owner 30 days prior to the expiration date.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Billing</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Core Billing Details</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract ID</label>
+                                                <input class="form-control" type="text" placeholder="000001" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Billing Type</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Billing Type</option>
+                                                    <option>Recurring</option>
+                                                    <option>Milestone</option>
+                                                    <option>Hybrid</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Billing Frequency (if recurring)</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Billing Frequency</option>
+                                                    <option>Monthly</option>
+                                                    <option>Quarterly</option>
+                                                    <option>Yearly</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Billing Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Invoicing Preferences</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label w-100">Billing Method</label>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox1" value="option1">
+                                                    <label class="form-check-label" for="inlineCheckbox1">Auto Invoice</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox2" value="option2">
+                                                    <label class="form-check-label" for="inlineCheckbox2">Manual Invoice</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label w-100">Invoice Delivery Method</label>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox1" value="option1">
+                                                    <label class="form-check-label" for="inlineCheckbox1">Email</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox2" value="option2">
+                                                    <label class="form-check-label" for="inlineCheckbox2">Portal</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox3" value="option3">
+                                                    <label class="form-check-label" for="inlineCheckbox3">Manual</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Recurring Billing</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Event Preference</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Billing Event ID</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract ID</label>
+                                                <input class="form-control" type="text" placeholder="000001" disabled>
+                                            </div>
+                                        </div>
+
+                                        <!-- <hr>
+
+                                        <h5 class="mb-3 fw-bold">Billing Period</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Billing Start Period</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Billing End Period</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                        </div> -->
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Financial Summary</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Amount</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Tax</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Total</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Due Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Status</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Status</option>
+                                                    <option>Pending</option>
+                                                    <option>Draft Invoice Created</option>
+                                                    <option>Approved</option>
+                                                    <option>Sent</option>
+                                                    <option>Approved</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Milestone</div>
+                                <section class="step-body">
+                                    <form>
+                                        
+                                        <h5 class="mb-3 fw-bold">Milestone Details</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Milestone Name</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Milestone Amount</label>
+                                                <input class="form-control" type="number">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Expected Completion Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12">
+                                                <label class="form-label">Milestone Description</label>
+                                                <textarea class="form-control" rows="3"></textarea>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Team & Approval</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Internal Owner</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Internal Owner</option>
+                                                    <option>Pending</option>
+                                                    <option>Draft Invoice Created</option>
+                                                    <option>Approved</option>
+                                                    <option>Sent</option>
+                                                    <option>Posted</option>
+                                                </select>
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Client Aprover</label>
+                                                <select class="form-select">
+                                                    <option selected>Select Client Aprover</option>
+                                                    <option>Pending</option>
+                                                    <option>Draft Invoice Created</option>
+                                                    <option>Approved</option>
+                                                    <option>Sent</option>
+                                                    <option>Posted</option>
+                                                </select>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Deliverables List</h5>
+                                        <div class="row g-3">
+                                            <div class="multi-field-wrapper">
+                                                <div class="multi-fields">
+                                                    <div class="multi-field d-flex mb-3 gap-2">
+                                                        <div class="w-95">
+                                                            <input type="text" class="form-control">
+                                                        </div>
+                                                        <button type="button" class="btn btn-danger btn-md remove-field w-5"><i class="fa-solid fa-trash"></i></button>
+                                                    </div>
+                                                </div>
+                                                <button type="button" class="btn btn-primary btn-md add-field">Add</button>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Dependencies (Optional)</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12">
+                                                <input type="text" class="form-control">
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Milestone Completion</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Milestone Reference</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Milestone ID</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Completion Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Evidence Upload </h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 uploader">
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Project Scope Document </h5>
+                                                    <p class="text-muted mb-0">PDF, DOCX, DOC</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Client Approval</h5>
+                                        <div class="row g-3">
+                                            <div class="col-6">
+                                                <input class="radioBtn" id="radio-yes" name="question" type="radio" value="yes" />
+                                                <label for="radio-yes" class="radio-pad"><div class="toggle-icon fa fa-check"></div><p class="my-1 ml-23">Yes</p></label>
+                                            </div>
+
+                                            <div class="col-6">
+                                                <input class="radioBtn" id="radio-no" name="question" type="radio" value="No" />
+                                                <label for="radio-no" class="radio-pad"><div class="toggle-icon fa fa-check"></div><p class="my-1 ml-23">No</p></label>
+                                            </div>
+
+                                            <div class="col-12">
+                                                <label class="form-label">Client Comments</label>
+                                                <textarea class="form-control" rows="3"></textarea>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Quality Assurance</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12">
+                                                <label class="form-label">Internal QA Comments</label>
+                                                <input type="text" class="form-control">
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Invoice</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Invoice Details</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Invoice No</label>
+                                                <input class="form-control" type="text" placeholder="0001" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Invoice Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Due Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4 mt-lg-auto">
+                                                <label class="form-label w-100">Billing Type</label>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox1" value="option1">
+                                                    <label class="form-check-label" for="inlineCheckbox1">Recurring</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox2" value="option2">
+                                                    <label class="form-check-label" for="inlineCheckbox2">Milestone</label>
+                                                </div>
+                                                <div class="form-check form-check-inline">
+                                                    <input class="form-check-input" type="radio" id="inlineCheckbox3" value="option3">
+                                                    <label class="form-check-label" for="inlineCheckbox3">One-Time</label>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Line Items</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12">
+                                                <div class="table-responsive">
+                                                    <table class="table table-bordered">
+                                                        <thead>
+                                                            <tr>
+                                                                <th>Item Description</th>
+                                                                <th>Quantity</th>
+                                                                <th>Unit Price</th>
+                                                                <th>Amount</th>
+                                                                <th>Tax %</th>
+                                                                <th>Total Amount</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>Cloud Infrastructure Server</td>
+                                                                <td>1</td>
+                                                                <td>$12,500.00</td>
+                                                                <td>$12,500.00</td>
+                                                                <td>8.0</td>
+                                                                <td>$13,500.00</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>Technical Support</td>
+                                                                <td>1</td>
+                                                                <td>$2,400.00</td>
+                                                                <td>$2,400.00</td>
+                                                                <td>8.0</td>
+                                                                <td>$2,592.00</td>
+                                                            </tr>
+                                                        </tbody>
+                                                        <tfoot>
+                                                            <tr>
+                                                                <th colspan="5" class="text-end">Subtotal</th>
+                                                                <td>$14,900.00</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <th colspan="5" class="text-end">Tax Total (8.0%)</th>
+                                                                <td>$1,192.00</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <th colspan="5" class="text-end">Grand Total</th>
+                                                                <td>$16,092.00</td>
+                                                            </tr>
+                                                        </tfoot>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">References</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Billing Event ID (if SaaS)</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Milestone ID (if custom)</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Contract ID</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">Attachments</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12">
+                                                <label class="form-label">Invoice Description</label>
+                                                <textarea class="form-control" rows="3"></textarea>
+                                            </div>
+                                            <div class="col-12 d-flex justify-content-end gap-3">
+                                                <button type="button" class="btn btn-primary">Download</button>
+                                                <button type="button" class="btn btn-primary">Send Email to Client</button>
+                                                <button type="button" class="btn btn-primary">View</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Payment</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Client & Invoice Selection</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12">
+                                                <div class="table-responsive">
+                                                    <table class="table table-bordered">
+                                                        <thead>
+                                                            <tr>
+                                                                <th></th>
+                                                                <th>Invoice No</th>
+                                                                <th>Date</th>
+                                                                <th>Due Balance</th>
+                                                            </tr>
+                                                        </thead>
+                                                        <tbody>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="form-check">
+                                                                        <input class="form-check-input" type="checkbox" id="inlineCheckbox1" value="option1">
+                                                                    </div>
+                                                                </td>
+                                                                <td>INV-2025-0082</td>
+                                                                <td>Oct 12, 2025</td>
+                                                                <td>$12,450.00</td>
+                                                            </tr>
+                                                            <tr>
+                                                                <td>
+                                                                    <div class="form-check">
+                                                                        <input class="form-check-input" type="checkbox" id="inlineCheckbox2" value="option2">
+                                                                    </div>
+                                                                </td>
+                                                                <td>INV-2025-0095</td>
+                                                                <td>Dec 04, 2025</td>
+                                                                <td>$3,120.50</td>
+                                                            </tr>
+                                                        </tbody>
+                                                    </table>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <hr>
+
+                                        <h5 class="mb-3 fw-bold">References</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label">Amount Received</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label w-100">Payment Mode</label>
+                                                <div class="btn-group bg-light px-3 py-1 gap-2" role="group">
+                                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off">
+                                                    <label class="btn rounded" for="btnradio1">Cash</label>
+
+                                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off" checked>
+                                                    <label class="btn rounded" for="btnradio2">Check</label>
+
+                                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                                    <label class="btn rounded" for="btnradio3">Bank Transfer</label>
+                                                </div>
+                                            </div>
+                                            <div class="row mt-3" id="check">
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <label class="form-label">Checque No</label>
+                                                    <input class="form-control" type="text">
+                                                </div>
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <label class="form-label">Bank Name</label>
+                                                    <input class="form-control" type="text">
+                                                </div>
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <label class="form-label">Value Date</label>
+                                                    <input class="form-control" type="date">
+                                                </div>
+                                            </div>
+                                            <div class="row mt-3 d-none" id="bank">
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <label class="form-label">Reference Number</label>
+                                                    <input class="form-control" type="text">
+                                                </div>
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <label class="form-label">Transfer Date</label>
+                                                    <input class="form-control" type="date">
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="col-12 uploader">
+                                                <label class="form-label">Receipt Upload</label>
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Click to Upload</h5>
+                                                    <p class="text-muted mb-0">PDF, DOC, DOCX</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">AR Exception</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Case Information</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Invoice No</label>
+                                                <input class="form-control" type="text" placeholder="0001" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Amount</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label">Days Overdue</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label w-100">Risk Category</label>
+                                                <div class="btn-group bg-light px-3 py-1 gap-2" role="group">
+                                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio11" autocomplete="off">
+                                                    <label class="btn rounded" for="btnradio11">Low</label>
+
+                                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio12" autocomplete="off" checked>
+                                                    <label class="btn rounded" for="btnradio12">Medium</label>
+
+                                                    <input type="radio" class="btn-check" name="btnradio" id="btnradio13" autocomplete="off">
+                                                    <label class="btn rounded" for="btnradio13">High</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-4">
+                                                <label class="form-label w-100">Escalation Level</label>
+                                                <div class="btn-group bg-light px-3 py-1 gap-2" role="group">
+                                                    <input type="radio" class="btn-check" name="btnradio2" id="btnradio21" autocomplete="off">
+                                                    <label class="btn rounded" for="btnradio21">Sales</label>
+
+                                                    <input type="radio" class="btn-check" name="btnradio2" id="btnradio22" autocomplete="off" checked>
+                                                    <label class="btn rounded" for="btnradio22">Finance</label>
+
+                                                    <input type="radio" class="btn-check" name="btnradio2" id="btnradio23" autocomplete="off">
+                                                    <label class="btn rounded" for="btnradio23">CEO</label>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <label class="form-label">Notes</label>
+                                                <textarea class="form-control" rows="3"></textarea>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+
+                                <div class="step-title border-top">Renewal</div>
+                                <section class="step-body">
+                                    <form>
+                                        <h5 class="mb-3 fw-bold">Renewal Details</h5>
+                                        <div class="row g-3">
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Client Name</label>
+                                                <input class="form-control" type="text" placeholder="BMC" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Contract ID</label>
+                                                <input class="form-control" type="text" placeholder="000001" disabled>
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Renewal Term</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">New Contract Value</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Discount %</label>
+                                                <input class="form-control" type="text">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">Start Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            <div class="col-12 col-md-6 col-lg-3">
+                                                <label class="form-label">End Date</label>
+                                                <input class="form-control" type="date">
+                                            </div>
+                                            
+                                            <div class="col-12 uploader">
+                                                <label class="form-label">Renewal Document Upload</label>
+                                                <label class="upload-box w-100">
+                                                    <input type="file" class="d-none file-input" multiple accept=".pdf, .doc, .docx">
+                                                    <h5>Click to Upload</h5>
+                                                    <p class="text-muted mb-0">PDF, DOC, DOCX</p>
+                                                </label>
+                                                <div class="preview-container row"></div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <p class="fs-11 text-muted fw-medium text-uppercase mb-0 copyright">
+                <span>Copyright ©</span>
+                <script>
+                    document.write(new Date().getFullYear());
+                </script>
+            </p>
+            <div class="d-flex align-items-center gap-4">
+                <a href="javascript:void(0);" class="fs-11 fw-semibold text-uppercase">Help</a>
+                <a href="javascript:void(0);" class="fs-11 fw-semibold text-uppercase">Terms</a>
+                <a href="javascript:void(0);" class="fs-11 fw-semibold text-uppercase">Privacy</a>
+            </div>
+        </footer>
+    </main>
+
+    <script src="assets/js/vendors.min.js"></script>
+    <script src="assets/js/common-init.min.js"></script>
+    <script src="assets/vendors/jquery-steps/jquery.steps.min.js"></script>
+    <script src="assets/js/client-onboarding.js"></script>
+</body>
+
+</html>
